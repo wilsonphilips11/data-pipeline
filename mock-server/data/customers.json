@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "1",
+    "first_name": "Andi",
+    "last_name": "Pratama",
+    "email": "andi.pratama@example.com",
+    "phone": "+628123450001",
+    "address": "Jakarta, Indonesia",
+    "date_of_birth": "1990-03-12",
+    "account_balance": 2500000.75,
+    "created_at": "2024-01-10T09:15:00"
+  },
+  {
+    "customer_id": "2",
+    "first_name": "Budi",
+    "last_name": "Santoso",
+    "email": "budi.santoso@example.com",
+    "phone": "+628123450002",
+    "address": "Bandung, Indonesia",
+    "date_of_birth": "1988-07-22",
+    "account_balance": 1750000.0,
+    "created_at": "2024-01-12T11:20:00"
+  },
+  {
+    "customer_id": "3",
+    "first_name": "Citra",
+    "last_name": "Lestari",
+    "email": "citra.lestari@example.com",
+    "phone": "+628123450003",
+    "address": "Surabaya, Indonesia",
+    "date_of_birth": "1995-01-05",
+    "account_balance": 3200000.5,
+    "created_at": "2024-01-15T14:45:00"
+  },
+  {
+    "customer_id": "4",
+    "first_name": "Dewi",
+    "last_name": "Kusuma",
+    "email": "dewi.kusuma@example.com",
+    "phone": "+628123450004",
+    "address": "Yogyakarta, Indonesia",
+    "date_of_birth": "1992-09-18",
+    "account_balance": 2100000.0,
+    "created_at": "2024-01-18T08:30:00"
+  },
+  {
+    "customer_id": "5",
+    "first_name": "Eko",
+    "last_name": "Saputra",
+    "email": "eko.saputra@example.com",
+    "phone": "+628123450005",
+    "address": "Medan, Indonesia",
+    "date_of_birth": "1987-11-30",
+    "account_balance": 980000.25,
+    "created_at": "2024-01-20T10:10:00"
+  },
+  {
+    "customer_id": "6",
+    "first_name": "Fitri",
+    "last_name": "Handayani",
+    "email": "fitri.handayani@example.com",
+    "phone": "+628123450006",
+    "address": "Semarang, Indonesia",
+    "date_of_birth": "1996-06-25",
+    "account_balance": 4500000.0,
+    "created_at": "2024-01-22T13:00:00"
+  },
+  {
+    "customer_id": "7",
+    "first_name": "Gilang",
+    "last_name": "Ramadhan",
+    "email": "gilang.ramadhan@example.com",
+    "phone": "+628123450007",
+    "address": "Makassar, Indonesia",
+    "date_of_birth": "1993-04-10",
+    "account_balance": 1230000.8,
+    "created_at": "2024-01-25T16:20:00"
+  },
+  {
+    "customer_id": "8",
+    "first_name": "Hani",
+    "last_name": "Putri",
+    "email": "hani.putri@example.com",
+    "phone": "+628123450008",
+    "address": "Palembang, Indonesia",
+    "date_of_birth": "1998-12-02",
+    "account_balance": 2750000.6,
+    "created_at": "2024-01-28T09:50:00"
+  },
+  {
+    "customer_id": "9",
+    "first_name": "Indra",
+    "last_name": "Wijaya",
+    "email": "indra.wijaya@example.com",
+    "phone": "+628123450009",
+    "address": "Denpasar, Indonesia",
+    "date_of_birth": "1991-08-14",
+    "account_balance": 3650000.0,
+    "created_at": "2024-02-01T12:10:00"
+  },
+  {
+    "customer_id": "10",
+    "first_name": "Joko",
+    "last_name": "Susilo",
+    "email": "joko.susilo@example.com",
+    "phone": "+628123450010",
+    "address": "Malang, Indonesia",
+    "date_of_birth": "1989-02-27",
+    "account_balance": 1990000.45,
+    "created_at": "2024-02-03T15:30:00"
+  },
+  {
+    "customer_id": "11",
+    "first_name": "Kartika",
+    "last_name": "Sari",
+    "email": "kartika.sari@example.com",
+    "phone": "+628123450011",
+    "address": "Bogor, Indonesia",
+    "date_of_birth": "1994-05-19",
+    "account_balance": 2870000.0,
+    "created_at": "2024-02-05T10:00:00"
+  },
+  {
+    "customer_id": "12",
+    "first_name": "Lukman",
+    "last_name": "Hakim",
+    "email": "lukman.hakim@example.com",
+    "phone": "+628123450012",
+    "address": "Depok, Indonesia",
+    "date_of_birth": "1986-10-11",
+    "account_balance": 1580000.75,
+    "created_at": "2024-02-07T14:10:00"
+  },
+  {
+    "customer_id": "13",
+    "first_name": "Maya",
+    "last_name": "Sari",
+    "email": "maya.sari@example.com",
+    "phone": "+628123450013",
+    "address": "Bekasi, Indonesia",
+    "date_of_birth": "1997-03-03",
+    "account_balance": 4020000.9,
+    "created_at": "2024-02-10T09:25:00"
+  },
+  {
+    "customer_id": "14",
+    "first_name": "Nanda",
+    "last_name": "Putra",
+    "email": "nanda.putra@example.com",
+    "phone": "+628123450014",
+    "address": "Tangerang, Indonesia",
+    "date_of_birth": "1992-06-17",
+    "account_balance": 2220000.0,
+    "created_at": "2024-02-12T11:45:00"
+  },
+  {
+    "customer_id": "15",
+    "first_name": "Oki",
+    "last_name": "Setiawan",
+    "email": "oki.setiawan@example.com",
+    "phone": "+628123450015",
+    "address": "Solo, Indonesia",
+    "date_of_birth": "1990-09-29",
+    "account_balance": 3100000.3,
+    "created_at": "2024-02-15T13:15:00"
+  },
+  {
+    "customer_id": "16",
+    "first_name": "Putri",
+    "last_name": "Ayu",
+    "email": "putri.ayu@example.com",
+    "phone": "+628123450016",
+    "address": "Balikpapan, Indonesia",
+    "date_of_birth": "1998-01-21",
+    "account_balance": 2750000.0,
+    "created_at": "2024-02-18T08:40:00"
+  },
+  {
+    "customer_id": "17",
+    "first_name": "Qori",
+    "last_name": "Ananda",
+    "email": "qori.ananda@example.com",
+    "phone": "+628123450017",
+    "address": "Padang, Indonesia",
+    "date_of_birth": "1993-07-07",
+    "account_balance": 1890000.6,
+    "created_at": "2024-02-20T16:00:00"
+  },
+  {
+    "customer_id": "18",
+    "first_name": "Rizky",
+    "last_name": "Firmansyah",
+    "email": "rizky.firmansyah@example.com",
+    "phone": "+628123450018",
+    "address": "Pontianak, Indonesia",
+    "date_of_birth": "1995-11-13",
+    "account_balance": 3340000.1,
+    "created_at": "2024-02-22T12:30:00"
+  },
+  {
+    "customer_id": "19",
+    "first_name": "Sari",
+    "last_name": "Melati",
+    "email": "sari.melati@example.com",
+    "phone": "+628123450019",
+    "address": "Banjarmasin, Indonesia",
+    "date_of_birth": "1991-04-01",
+    "account_balance": 1450000.0,
+    "created_at": "2024-02-25T10:20:00"
+  },
+  {
+    "customer_id": "20",
+    "first_name": "Taufik",
+    "last_name": "Hidayat",
+    "email": "taufik.hidayat@example.com",
+    "phone": "+628123450020",
+    "address": "Manado, Indonesia",
+    "date_of_birth": "1989-12-09",
+    "account_balance": 5000000.0,
+    "created_at": "2024-02-28T15:45:00"
+  }
+]
